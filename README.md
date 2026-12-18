@@ -1,4 +1,4 @@
-<h1 align="center">Sales &amp; Inventory Manager ERP</h1>
+<h1 align="center">🚀  Sales &amp; Inventory Manager ERP</h1>
 <a id="top"></a>
 <p align="center">
   <strong>Run your stock, sales, purchases and accounts from one desktop app.</strong><br>
@@ -24,7 +24,7 @@
 
 ---
 
-## What is it?
+## 📖 What is it?
 
 **Sales & Inventory Manager ERP** is a desktop business application that brings the daily work of a trading business into one place: what you have in stock, what you sold, what you bought, who owes you, and who you owe.
 
@@ -34,7 +34,7 @@ Start with the **Free edition** to try it on real work, then move up only when y
 
 ---
 
-## Problems it solves
+## 🎯 Problems it solves
 
 | The everyday headache | How the app fixes it |
 | :--- | :--- |
@@ -51,7 +51,7 @@ Start with the **Free edition** to try it on real work, then move up only when y
 
 ---
 
-## Why businesses choose it
+## ✨ Why businesses choose it
 
 - **Pay once, own it.** One-time lifetime payment. No renewals, no per-user fees, no surprise invoices.
 - **Fully offline.** Your data stays on your machine. Power cuts and weak internet no longer stop your counter.
@@ -62,7 +62,7 @@ Start with the **Free edition** to try it on real work, then move up only when y
 
 ---
 
-## Features
+## ⭐ Features
 
 ### Sell
 - **Walk-in POS** for quick counter sales, with receipts for 80mm thermal printers and A4 paper.
@@ -89,7 +89,7 @@ Start with the **Free edition** to try it on real work, then move up only when y
 
 ---
 
-## Editions and pricing
+## 📊 Editions and pricing
 
 All prices are **one-time, lifetime** payments. No subscriptions.
 
@@ -119,7 +119,7 @@ All prices are **one-time, lifetime** payments. No subscriptions.
 
 ---
 
-## Getting started
+## 🚦 Getting started
 
 1. **Download** the latest version from the [Releases page](../../releases/latest).
 2. **Install and open** the app.
@@ -135,7 +135,7 @@ Open the app, click the license pill in the top navigation (or any locked featur
 
 ---
 
-## Frequently asked questions
+## ❓ Frequently asked questions
 
 **Do I need an internet connection?**
 No. The app is a 100% offline desktop ERP.
@@ -160,7 +160,7 @@ Yes, on the Standard and Professional editions, with role-based access control.
 
 ---
 
-## Contact
+## 💬 Contact
 
 Questions, feedback or a custom requirement? Get in touch.
 
