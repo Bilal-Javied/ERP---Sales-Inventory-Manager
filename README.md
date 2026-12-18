@@ -1,3 +1,4 @@
+
 <h1 align="center">🚀  Sales &amp; Inventory Manager ERP</h1>
 <a id="top"></a>
 <p align="center">
@@ -18,9 +19,7 @@
   <a href="#getting-started">Getting started</a> ·
   <a href="#contact">Contact</a>
 </p>
-
-<!-- ADD A HERO SCREENSHOT HERE. It is the single best way to win a visitor, e.g.
-<p align="center"><img src="docs/screenshots/dashboard.png" alt="Dashboard" width="900"></p> -->
+<img width="1583" height="852" alt="pro" src="https://github.com/user-attachments/assets/b8919e19-e741-49e8-b1e3-11908fff3885" />
 
 ---
 
@@ -67,23 +66,28 @@ Start with the **Free edition** to try it on real work, then move up only when y
 ### Sell
 - **Walk-in POS** for quick counter sales, with receipts for 80mm thermal printers and A4 paper.
 - **Customers, Sales & Quotations** to manage buyers, raise sales and send quotes, with A4 print and PDF output.
+<img width="1552" height="526" alt="sale" src="https://github.com/user-attachments/assets/654c85e6-b64f-4716-9512-ee262df4d43f" />
 
 ### Stock
 - **Inventory management** with item tracking, stock-in and manual adjustments.
 - **Multi-location stock** to manage more than one store or warehouse (Standard and above).
+<img width="1574" height="605" alt="stock" src="https://github.com/user-attachments/assets/ce7df0bd-11d3-4741-8891-866015a14c0c" />
 
 ### Buy
 - **Vendors, Purchases & Ledgers** to record what you buy and keep running supplier ledgers, with A4 print and PDF output.
+<img width="1565" height="559" alt="vendors" src="https://github.com/user-attachments/assets/0e0f8308-4506-40d5-9020-3184a05cf791" />
 
 ### Know your numbers
 - **Dashboard** with operational cards and graphs. The Professional edition adds profit and full financials.
 - **Financials & Accounting** with a full module and financial statement PDFs (Professional).
 - **Excel exports (.xlsx)** for your own analysis (Professional).
+<img width="1566" height="531" alt="financials" src="https://github.com/user-attachments/assets/8b7fcbc2-7398-41bb-922d-76820f6b09b0" />
 
 ### Protect and control
 - **Backup & Restore** to keep your data safe (Basic and above).
 - **Authentication and roles:** from automatic single-user login, to an optional admin PIN or password, to multi-user accounts with full role-based access control.
 - **Configuration & Branding** so your documents carry your identity.
+<img width="1568" height="645" alt="bkup" src="https://github.com/user-attachments/assets/36c7a11f-d30f-4a57-8934-a5061147d8ad" />
 
 <!-- ADD MORE SCREENSHOTS HERE, e.g. POS, inventory list, dashboard, printed A4 invoice -->
 
