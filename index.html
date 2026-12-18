@@ -19,6 +19,11 @@
       --primary-ink: #042f2e;
       --primary-hover: #5eead4;
       --accent-soft: rgba(45, 212, 191, 0.12);
+      --pro-bg: #113a35;
+      --pro-border: #1e5b53;
+      --amber: #f5b038;
+      --amber-hover: #fbbf24;
+      --amber-ink: #111827;
       --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
       --nav-bg: rgba(11, 17, 32, 0.88);
     }
@@ -36,6 +41,11 @@
       --primary-ink: #ffffff;
       --primary-hover: #0f766e;
       --accent-soft: rgba(13, 148, 136, 0.1);
+      --pro-bg: #0f3d37;
+      --pro-border: #14534b;
+      --amber: #f5b038;
+      --amber-hover: #fbbf24;
+      --amber-ink: #111827;
       --shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
       --nav-bg: rgba(248, 250, 252, 0.9);
     }
@@ -105,6 +115,16 @@
     .btn-primary:hover { background: var(--primary-hover); text-decoration: none; }
     .btn-secondary { background: var(--card); border-color: var(--border-strong); color: var(--text); }
     .btn-secondary:hover { border-color: var(--primary); text-decoration: none; }
+    .btn-amber {
+      background: var(--amber);
+      color: var(--amber-ink);
+      font-weight: 700;
+      border-radius: 10px;
+      padding: 13px 20px;
+      text-align: left;
+      justify-content: flex-start;
+    }
+    .btn-amber:hover { background: var(--amber-hover); text-decoration: none; }
     .btn-sm { padding: 8px 14px; font-size: 0.88rem; }
 
     /* Split Hero */
@@ -194,26 +214,52 @@
     }
     .edition-card {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: 12px; padding: 26px 24px;
+      border-radius: 14px; padding: 28px 24px;
       display: flex; flex-direction: column; justify-content: space-between;
     }
-    .edition-card.popular {
-      border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary);
-    }
-    .edition-tag {
-      display: inline-block; background: var(--accent-soft); color: var(--primary);
-      border: 1px solid var(--primary); font-size: 0.76rem; font-weight: 700;
-      padding: 2px 10px; border-radius: 999px; margin-bottom: 10px;
-    }
-    .edition-price { font-size: 2.25rem; font-weight: 800; margin: 8px 0 4px; }
+    .edition-card h3 { font-size: 1.25rem; font-weight: 700; }
+    .edition-price { font-size: 2.5rem; font-weight: 800; margin: 8px 0 6px; letter-spacing: -0.02em; }
     .edition-price span { font-size: 0.92rem; font-weight: 500; color: var(--muted); }
-    .edition-desc { font-size: 0.93rem; color: var(--muted); margin-bottom: 16px; }
-    .edition-card ul { list-style: none; margin-bottom: 22px; }
+    .edition-desc { font-size: 0.94rem; color: var(--muted); margin-bottom: 16px; }
+    .edition-sub { font-size: 0.9rem; font-weight: 600; color: var(--muted); margin-bottom: 12px; }
+    .edition-card ul { list-style: none; margin-bottom: 26px; }
     .edition-card li {
-      font-size: 0.91rem; color: var(--muted); padding: 6px 0;
-      border-bottom: 1px solid var(--border);
+      position: relative; padding-left: 22px;
+      font-size: 0.92rem; color: var(--muted); padding-top: 6px; padding-bottom: 6px;
     }
-    .edition-card li:last-child { border-bottom: none; }
+    .edition-card li::before {
+      content: "✓"; position: absolute; left: 0; color: var(--primary); font-weight: 800;
+    }
+
+    /* Featured Professional Card (Teal + Amber styling) */
+    .edition-card.featured-pro {
+      background: var(--pro-bg);
+      border-color: var(--pro-border);
+      color: #f8fafc;
+    }
+    .edition-card.featured-pro h3,
+    .edition-card.featured-pro .edition-price {
+      color: #ffffff;
+    }
+    .edition-card.featured-pro .edition-price span,
+    .edition-card.featured-pro .edition-desc,
+    .edition-card.featured-pro .edition-sub,
+    .edition-card.featured-pro li {
+      color: #cbd5e1;
+    }
+    .edition-card.featured-pro li::before {
+      color: var(--amber);
+    }
+    .edition-tag-amber {
+      display: inline-block;
+      background: var(--amber);
+      color: var(--amber-ink);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
 
     /* Table */
     .table-wrap { overflow-x: auto; margin: 36px 0 24px; border: 1px solid var(--border); border-radius: 12px; }
@@ -502,7 +548,8 @@
             <div>
               <h3>Basic</h3>
               <div class="edition-price">$57 <span>one time</span></div>
-              <p class="edition-desc">Unlimited billing, safely backed up. Everything in Free, plus:</p>
+              <p class="edition-desc">Unlimited billing, safely backed up.</p>
+              <p class="edition-sub">Everything in Free, plus:</p>
               <ul>
                 <li>Unlimited Walk-in POS (80mm and A4)</li>
                 <li>Unlimited items, 1 location</li>
@@ -515,12 +562,12 @@
             <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bilaljaavied@gmail.com&su=Basic%20Edition%20Inquiry" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Ask about Basic</a>
           </div>
 
-          <div class="edition-card popular">
+          <div class="edition-card">
             <div>
-              <span class="edition-tag">The complete package</span>
               <h3>Standard</h3>
               <div class="edition-price">$111 <span>one time</span></div>
-              <p class="edition-desc">Run customers, vendors and a team. Everything in Basic, plus:</p>
+              <p class="edition-desc">Run customers, vendors and a team.</p>
+              <p class="edition-sub">Everything in Basic, plus:</p>
               <ul>
                 <li>Customers, Sales and Quotations, with A4 print and PDF</li>
                 <li>Vendors, Purchases and Ledgers, with A4 print and PDF</li>
@@ -528,14 +575,16 @@
                 <li>Multi-user accounts and full role-based access</li>
               </ul>
             </div>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bilaljaavied@gmail.com&su=Standard%20Edition%20Inquiry" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ask about Standard</a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bilaljaavied@gmail.com&su=Standard%20Edition%20Inquiry" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Ask about Standard</a>
           </div>
 
-          <div class="edition-card">
+          <div class="edition-card featured-pro">
             <div>
+              <span class="edition-tag-amber">The complete package</span>
               <h3>Professional</h3>
               <div class="edition-price">$185 <span>one time</span></div>
-              <p class="edition-desc">See the full picture of your business. Everything in Standard, plus:</p>
+              <p class="edition-desc">See the full picture of your business.</p>
+              <p class="edition-sub">Everything in Standard, plus:</p>
               <ul>
                 <li>Full dashboard with profit and financials</li>
                 <li>Financials and Accounting, with financial statement PDFs</li>
@@ -544,7 +593,7 @@
                 <li>Upload your own training guides</li>
               </ul>
             </div>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bilaljaavied@gmail.com&su=Professional%20Edition%20Inquiry" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Ask about Professional</a>
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bilaljaavied@gmail.com&su=Professional%20Edition%20Inquiry" target="_blank" rel="noopener noreferrer" class="btn btn-amber">Ask about Professional</a>
           </div>
         </div>
 
@@ -632,7 +681,7 @@
           <div class="problem-card"><h3>Can I try it first?</h3><p>Yes. Use the Free edition, or request a trial of the paid features from inside the app.</p></div>
           <div class="problem-card"><h3>What are the limits of the Free edition?</h3><p>Up to 100 Walk-in POS sales created per month, 500 active items and one location. Moving up an edition unlocks more.</p></div>
           <div class="problem-card"><h3>Can I reprint receipts on the Free edition?</h3><p>Yes. Reprints are always allowed, and the monthly creation count resets every month.</p></div>
-          <div class="problem-card"><h3>Will it print to my receipt printer?</h3><p>The Walk-in POS supports 80mm receipts as well as A4.</p></div>
+          <div class="problem-card"><h3>Will it print to my receipt printer?</h3><p>The Walk-in POS supports 80mm thermal receipts as well as A4.</p></div>
           <div class="problem-card"><h3>Can my staff have their own logins?</h3><p>Yes, on the Standard and Professional editions, with role-based access control.</p></div>
         </div>
       </div>
