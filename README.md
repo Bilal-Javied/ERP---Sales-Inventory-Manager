@@ -61,7 +61,7 @@ Start with the **Free edition** to try it on real work, then move up only when y
 - **Easy to learn.** Built-in training guides are available on every edition, and Professional users can upload their own.
 
 ---
-
+<a id="features"></a>
 ## ⭐ Features
 
 ### Sell
@@ -88,9 +88,9 @@ Start with the **Free edition** to try it on real work, then move up only when y
 <!-- ADD MORE SCREENSHOTS HERE, e.g. POS, inventory list, dashboard, printed A4 invoice -->
 
 ---
-
-## 📊 Editions and pricing
 <a id="editions-and-pricing"></a>
+## 📊 Editions and pricing
+
 All prices are **one-time, lifetime** payments. No subscriptions.
 
 | | **Free** | **Basic** | **Standard** | **Professional** |
@@ -118,7 +118,7 @@ All prices are **one-time, lifetime** payments. No subscriptions.
 - **Professional:** you want the whole picture, including profit, full accounting, financial statements, Excel exports and complete branding.
 
 ---
-
+<a id="getting-started"></a>
 ## 🚦 Getting started
 
 1. **Download** the latest version from the [Releases page](../../releases/latest).
@@ -159,7 +159,7 @@ The Walk-in POS supports 80mm receipts as well as A4.
 Yes, on the Standard and Professional editions, with role-based access control.
 
 ---
-
+<a id="contact"></a>
 ## 💬 Contact
 
 Questions, feedback or a custom requirement? Get in touch.
