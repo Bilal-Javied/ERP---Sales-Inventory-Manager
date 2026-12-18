@@ -90,7 +90,7 @@ Start with the **Free edition** to try it on real work, then move up only when y
 ---
 
 ## 📊 Editions and pricing
-
+<a id="editions-and-pricing"></a>
 All prices are **one-time, lifetime** payments. No subscriptions.
 
 | | **Free** | **Basic** | **Standard** | **Professional** |
